@@ -1,0 +1,124 @@
+
+/* Style general */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f2;
+    color: #444;
+}
+
+/* En-tete */
+header {
+    background-color: #e8e8e3;
+    color: #333;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Menu */
+nav {
+    background-color: #d6d6d1;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    margin: 15px;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Lien actif */
+nav a.actif {
+    background-color: #888882;
+    color: white;
+}
+
+/* Effet au survol */
+nav a:hover {
+    background-color: #b5b5ae;
+    color: white;
+}
+
+/* Contenu principal */
+main {
+    background-color: #fffefa;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 1000px;
+    min-height: 350px;
+    border-radius: 8px;
+}
+
+/* Titres */
+h2, h3 {
+    color: #555;
+}
+
+/* Tableaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+th {
+    background-color: #d6d6d1;
+    color: #333;
+}
+
+td, th {
+    border: 1px solid #d0d0ca;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f3f3ef;
+}
+
+/* Badge nouveau */
+.nouveau {
+    background-color: #888882;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* Formulaire */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #888882;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #666660;
+}
+
+/* Pied de page */
+footer {
+    background-color: #e8e8e3;
+    color: #444;
+    text-align: center;
+    padding: 18px;
+    margin-top: 25px;
+}
