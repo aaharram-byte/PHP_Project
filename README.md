@@ -1,44 +1,24 @@
-# Nom de l'application
+# Location de Voiture EL BRAHMI
 
-Une phrase qui décrit l'application et à qui elle s'adresse.
+Application web PHP/MySQL de location de voitures destinée aux clients, membres et administrateurs (projet Séance 11).
 
 ## Équipe
-- Prénom NOM — rôle principal (ex. : base de données, authentification)
-- Prénom NOM — ...
-- Prénom NOM — ...
+- Ali Aharram — infrastructure backend, base de données (`sql/base.sql`), sécurité et correctifs PHP
+- Ilyass El Brahmi — intégration, pages et collaboration Git
+- Moncef Taha — documentation, tests fonctionnels et validation finale
 
 ## Fonctionnalités
-- Visiteur : ...
-- Membre connecté : ...
-- Administrateur : ...
+- Visiteur : consultation de l'accueil, à propos, catalogue (`catalogue.php`), nouveautés (`nouveautes.php`) et formulaire de contact (`contact.php`).
+- Membre connecté : accès aux fonctionnalités réservées aux membres authentifiés.
+- Administrateur : gestion et contrôle d'accès selon les rôles.
 
-## Installation (XAMPP)
-1. Copier le dossier dans `htdocs/`.
-2. Dans phpMyAdmin, créer la base `nom_de_la_base` (interclassement utf8mb4_unicode_ci),
-   puis importer `sql/base.sql`.
-3. Vérifier les paramètres de connexion dans `includes/config.php`.
-4. Ouvrir http://localhost/nom-du-dossier/
+## Installation locale (XAMPP)
+1. Cloner le dépôt dans le dossier de travail (`PHP_Project` / `minisite`).
+2. Démarrer **Apache** et **MySQL** dans XAMPP.
+3. Créer la base `location_voitures` (`utf8mb4_unicode_ci`) dans phpMyAdmin et importer `sql/base.sql`.
+4. Vérifier la connexion PDO dans `includes/config.php` (`root` sans mot de passe en local).
+5. Ouvrir l'application dans le navigateur.
 
 ## Comptes de test
-| Rôle | Email | Mot de passe |
-|---|---|---|
-| Administrateur | admin@exemple.ma | ... |
-| Membre | membre@exemple.ma | ... |
-
-## Structure de la base de données
-- `table1` : ... (relation avec `table2` : ...)
-- ...
-
-## Sécurité
-Mesures mises en place : requêtes préparées, échappement des sorties, jetons CSRF,
-mots de passe hachés, contrôle d'accès... (voir AUDIT.md)
-
-## Usage de l'IA
-- Outils utilisés : ...
-- Pour quoi faire : ...
-- Exemples d'erreurs repérées dans le code généré et corrigées : ...
-- Ce que nous avons appris : ...
-(détail dans JOURNAL-IA.md)
-
-## Limites et améliorations possibles
-- ...
+- Administrateur : `admin@elbrahmi.ma` (vérifier le mot de passe associé au hash dans `sql/base.sql` / auth PHP)
+- Membre : `membre@elbrahmi.ma` (vérifier le mot de passe associé au hash dans `sql/base.sql` / auth PHP)
