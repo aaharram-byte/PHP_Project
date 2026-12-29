@@ -16,6 +16,7 @@
 
 <nav>
 <?php
+require_once __DIR__ . "/auth.php";
 $pageCourante = basename($_SERVER['SCRIPT_NAME']);
 
 foreach ($menu as $fichier => $libelle) {
@@ -25,7 +26,19 @@ foreach ($menu as $fichier => $libelle) {
         echo "<a href='$fichier'>$libelle</a>";
     }
 }
+
+if (empty($_SESSION["utilisateur"])) {
+    echo "<a href='connexion.php'>Connexion</a>";
+    echo "<a href='inscription.php'>Inscription</a>";
+} else {
+    if ($_SESSION["utilisateur"]["role"] === "admin") {
+        echo "<a href='vehicules.php'>Gestion</a>";
+    }
+    echo "<form method='POST' action='deconnexion.php' style='display:inline'>";
+    echo "<input type='hidden' name='csrf' value='" . htmlspecialchars(jetonCsrf()) . "'>";
+    echo "<button type='submit'>Déconnexion</button></form>";
+}
 ?>
 </nav>
 
-<main
+<main>

@@ -29,8 +29,8 @@ require_once "includes/header.php";
             ?>
 
             <tr>
-                <td><?= $vehicule["modele"] ?></td>
-                <td><?= $vehicule["marque"] ?></td>
+                <td><?= e($vehicule["modele"]) ?></td>
+                <td><?= e($vehicule["marque"]) ?></td>
                 <td><?= formaterPrix($vehicule["prix"]) ?></td>
             </tr>
 

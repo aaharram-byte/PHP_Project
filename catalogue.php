@@ -22,7 +22,7 @@ $total = 0;
 
 foreach ($listeCategories as $categorie) {
 
-    echo "<h3>$categorie</h3>";
+    echo "<h3>" . e($categorie) . "</h3>";
 
     $vehiculesCategorie = vehiculesParCategorie($vehicules, $categorie);
 
@@ -48,7 +48,7 @@ foreach ($listeCategories as $categorie) {
             <tr>
 
                 <td>
-                    <?= $vehicule["modele"] ?>
+                    <?= e($vehicule["modele"]) ?>
 
                     <?php
                     if ($vehicule["nouveau"] == true) {
@@ -57,7 +57,7 @@ foreach ($listeCategories as $categorie) {
                     ?>
                 </td>
 
-                <td><?= $vehicule["marque"] ?></td>
+                <td><?= e($vehicule["marque"]) ?></td>
 
                 <td><?= formaterPrix($vehicule["prix"]) ?></td>
 
