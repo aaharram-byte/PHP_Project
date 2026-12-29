@@ -77,8 +77,7 @@ foreach ($listeCategories as $categorie) {
 
 }
 
-$moyenne = $total / count($vehicules);
-
+$moyenne = count($vehicules) > 0 ? $total / count($vehicules) : 0;
 ?>
 
 <h3>Prix moyen de location : <?= formaterPrix($moyenne) ?></h3>

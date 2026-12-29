@@ -10,7 +10,7 @@ require_once "includes/header.php";
 
 ?>
 
-<h2>Nos derniers nouveautés</h2>
+<h2>Nos dernières nouveautés</h2>
 
 <table>
 
